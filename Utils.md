@@ -25,3 +25,9 @@ Pour importer un css, il suffit de rajouter un import de celui-ci dans le fichie
 Sur la classe ou la méthode que l'on souhaite sécuriser : 
 
     @Secured(AuthoritiesConstants.ADMIN)
+
+## Sécuriser sur Angular
+
+Pour afficher ou non un item en fonction du rôle de l'utilisateur connecté : 
+
+    *jhiHasAnyAuthority="'ROLE_ADMIN'"
