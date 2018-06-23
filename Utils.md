@@ -10,7 +10,7 @@ Pour générer une entitée et tous les services s'y rapportant :
 
 Dans le fichier "added_entity_[name].xml" ajouter la contrainte suivante sur la colonne :
 
-    <constraints nullable="false" unique="true" uniqueConstraintName="uk_tag_name" />
+    <constraints nullable="false" unique="true" uniqueConstraintName="[uk_name]" />
 
 Dans l'objet java de l'entity ajouter l'annotation suivante :
 
