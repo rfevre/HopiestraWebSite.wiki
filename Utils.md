@@ -19,3 +19,9 @@ Dans l'objet java de l'entity ajouter l'annotation suivante :
 ## Importer un css
 
 Pour importer un css, il suffit de rajouter un import de celui-ci dans le fichier "vendor.css".
+
+## Sécuriser une API
+
+Sur la classe ou la méthode que l'on souhaite sécuriser : 
+
+    @Secured(AuthoritiesConstants.ADMIN)
