@@ -44,7 +44,7 @@ Pour afficher ou non un item en fonction du rôle de l'utilisateur connecté :
 
 3. In the root of your project run the command:
 
-    yo jhipster:entity [entityName]
+   > yo jhipster:entity [entityName]
 
 NOTE: this command by default overwrite all your manual changes. I recommend to do a commit on a VCS repository before to run this command to eventually revert any not required change.
 
