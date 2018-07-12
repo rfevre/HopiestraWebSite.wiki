@@ -50,4 +50,4 @@ NOTE: this command by default overwrite all your manual changes. I recommend to 
 
 4. run liquibase diff
 
-   >  mvn liquibase:diff
+   >  ./mvnw liquibase:diff
